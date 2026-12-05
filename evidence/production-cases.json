@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "scope": "Redacted values from existing production receipts and local file inspections.",
+  "cases": {
+    "ep06": {
+      "source_kind": "historical live generation and delivery receipts",
+      "model": "MiniMax-H3",
+      "generation_mode": "reference-conditioned",
+      "successful_jobs": 4,
+      "requested_seconds": 24,
+      "recorded_generation_cost_cny": 2.16,
+      "shots": [
+        {
+          "shot_id": "S01",
+          "status": "succeeded",
+          "requested_seconds": 8,
+          "recorded_cost_cny": 0.72,
+          "recorded_latency_ms": 39084,
+          "output_hash_matches_receipt": true
+        },
+        {
+          "shot_id": "S02",
+          "status": "succeeded",
+          "requested_seconds": 4,
+          "recorded_cost_cny": 0.36,
+          "recorded_latency_ms": 21724,
+          "output_hash_matches_receipt": true
+        },
+        {
+          "shot_id": "S03",
+          "status": "succeeded",
+          "requested_seconds": 6,
+          "recorded_cost_cny": 0.54,
+          "recorded_latency_ms": 33691,
+          "output_hash_matches_receipt": true
+        },
+        {
+          "shot_id": "S04",
+          "status": "succeeded",
+          "requested_seconds": 6,
+          "recorded_cost_cny": 0.54,
+          "recorded_latency_ms": 31315,
+          "output_hash_matches_receipt": true
+        }
+      ],
+      "watch_cut": {
+        "width": 1344,
+        "height": 768,
+        "frames": 615,
+        "frame_rate": "24/1",
+        "container_duration_seconds": 25.666667,
+        "video_duration_seconds": 25.625,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      },
+      "subtitled_cut_cues": 4,
+      "g3": false,
+      "can_publish": false
+    },
+    "ep03_recut": {
+      "source_kind": "historical recut receipt and media probes",
+      "replaced_shot": "S01",
+      "new_generation_posts": 0,
+      "master_overwritten": false,
+      "g3": false,
+      "can_publish": false,
+      "original": {
+        "width": 1344,
+        "height": 768,
+        "frames": 696,
+        "frame_rate": "24/1",
+        "container_duration_seconds": 29.0,
+        "video_duration_seconds": 29.0,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      },
+      "derivative": {
+        "width": 1344,
+        "height": 768,
+        "frames": 696,
+        "frame_rate": "24/1",
+        "container_duration_seconds": 29.0,
+        "video_duration_seconds": 29.0,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      }
+    },
+    "unpaid_factory": {
+      "source_kind": "historical factory orchestration receipt",
+      "paid": false,
+      "g3": false,
+      "steps_total": 30,
+      "steps_ok": 30,
+      "steps_failed": 0,
+      "selected_steps": [
+        {
+          "name": "script-contract",
+          "status": "OK"
+        },
+        {
+          "name": "director-plans",
+          "status": "OK"
+        },
+        {
+          "name": "shot-queues",
+          "status": "OK"
+        },
+        {
+          "name": "jury",
+          "status": "OK"
+        },
+        {
+          "name": "retake-plans",
+          "status": "OK"
+        },
+        {
+          "name": "publish-queue",
+          "status": "OK"
+        }
+      ]
+    }
+  },
+  "excerpt": {
+    "path": "assets/ep06-excerpt.mp4",
+    "source_start_seconds": 12,
+    "width": 1050,
+    "height": 600,
+    "frames": 144,
+    "frame_rate": "24/1",
+    "container_duration_seconds": 6.0,
+    "video_duration_seconds": 6.0,
+    "video_codec": "h264",
+    "audio_codec": null
+  },
+  "assets": [
+    {
+      "path": "assets/architecture.svg",
+      "bytes": 5678,
+      "sha256": "b1c13402e2f9e9a8c09d5aa5bb5560307751bdfdd9563711bdc9a4bb139ffec6"
+    },
+    {
+      "path": "assets/ep03-recut.jpg",
+      "bytes": 110018,
+      "sha256": "679de6cd0b2a28b26d9a314cf292532f32f563c9efa2af30c99ec2441dd26623"
+    },
+    {
+      "path": "assets/ep06-excerpt.mp4",
+      "bytes": 1360837,
+      "sha256": "9d250764eb6f91ec204f5015c67894a231c9c2f5c7c53a5fe2e85f47c947f4bc"
+    },
+    {
+      "path": "assets/ep06-frames.jpg",
+      "bytes": 215971,
+      "sha256": "14e03531a048a4b4ec770a46362b6757485b721a69ead1287cc10da35cd8156d"
+    },
+    {
+      "path": "assets/qc-identity.jpg",
+      "bytes": 84604,
+      "sha256": "d7f5498a9a033146c8468416c95f1e1f957670fa96f9cc0f6a127df5a6d67c21"
+    },
+    {
+      "path": "assets/qc-motion-delivery.jpg",
+      "bytes": 117412,
+      "sha256": "53b34d380a21385f792bc40f39feb0cc498325e2c04c5778b84a7f62cc1b2bc7"
+    }
+  ]
+}

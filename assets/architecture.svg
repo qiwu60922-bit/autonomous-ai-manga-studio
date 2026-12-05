@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="724" viewBox="0 0 1200 724" role="img" aria-labelledby="title desc">
+  <title id="title">Autonomous AI Manga Studio production architecture</title>
+  <desc id="desc">Specialists hand off plans to the TypeScript CLI. An operator authorizes paid generation and controls the release gate. The CLI plans episodes, builds shot queues, generates clips through MiniMax H3, edits them with FFmpeg, and produces evidence for quality checks and retakes.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#22334a" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#78d2c9"/>
+    </marker>
+    <marker id="human-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#ffbc7b"/>
+    </marker>
+    <style>
+      text { font-family: 'Segoe UI', system-ui, sans-serif; fill: #edf3ff; }
+      .title { font-size: 36px; font-weight: 700; }
+      .section { font-size: 15px; font-weight: 700; letter-spacing: 2px; fill: #9daecc; }
+      .heading { font-size: 23px; font-weight: 650; }
+      .body { font-size: 17px; fill: #c1d0e8; }
+      .foot { font-size: 15px; fill: #aabedb; }
+      .line { stroke: #78d2c9; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .human { stroke: #ffbc7b; stroke-width: 2.5; stroke-dasharray: 7 6; fill: none; marker-end: url(#human-arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="724" rx="22" fill="#0e1726"/>
+  <rect x="1" y="1" width="1198" height="722" rx="21" fill="url(#grid)" stroke="#33445e"/>
+  <text x="44" y="58" class="title">Studio production architecture</text>
+  <text x="46" y="87" class="body">Specialist handoffs, a local CLI and a reviewable trail of artifacts</text>
+
+  <path class="line" d="M236 230V304"/>
+  <path class="human" d="M719 230V304"/>
+  <path class="human" d="M1154 188H1168V585H1153"/>
+  <path class="line" d="M290 377H318"/>
+  <path class="line" d="M566 377H594"/>
+  <path class="line" d="M842 377H870"/>
+  <path class="line" d="M444 455V522"/>
+  <path class="line" d="M1003 455V522"/>
+  <path class="line" d="M650 594H595"/>
+
+  <text x="46" y="126" class="section">CONTROL AND APPROVAL</text>
+  <g>
+    <rect x="44" y="146" width="548" height="84" rx="12" fill="#15293b" stroke="#5da8ce" stroke-width="1.5"/>
+    <text x="62" y="179" class="heading">Controller and specialist agents</text>
+    <text x="62" y="207" class="body">Role definitions, task board, evidence handoffs</text>
+  </g>
+  <g>
+    <rect x="648" y="146" width="506" height="84" rx="12" fill="#302637" stroke="#ffbc7b" stroke-width="1.5"/>
+    <text x="667" y="179" class="heading">Human operator</text>
+    <text x="667" y="207" class="body">Paid generation approval and G3 release decision</text>
+  </g>
+
+  <text x="46" y="281" class="section">PRODUCTION CLI</text>
+  <g>
+    <rect x="44" y="306" width="246" height="149" rx="12" fill="#182b38" stroke="#5db9af" stroke-width="1.5"/>
+    <text x="63" y="342" class="heading">Plan episode</text>
+    <text x="63" y="378" class="body">Series bible and script</text>
+    <text x="63" y="404" class="body">Director plan</text>
+    <text x="63" y="430" class="body">Character references</text>
+  </g>
+  <g>
+    <rect x="320" y="306" width="246" height="149" rx="12" fill="#182b38" stroke="#5db9af" stroke-width="1.5"/>
+    <text x="339" y="342" class="heading">Queue shots</text>
+    <text x="339" y="378" class="body">Camera and duration</text>
+    <text x="339" y="404" class="body">Frame and scene refs</text>
+    <text x="339" y="430" class="body">Shot and job state</text>
+  </g>
+  <g>
+    <rect x="596" y="306" width="246" height="149" rx="12" fill="#322a22" stroke="#f4bb73" stroke-width="1.5"/>
+    <text x="615" y="342" class="heading">Generate clips</text>
+    <text x="615" y="378" class="body">MiniMax H3 live route</text>
+    <text x="615" y="404" class="body">Submit, poll, collect</text>
+    <text x="615" y="430" class="body">Cost and content hashes</text>
+  </g>
+  <g>
+    <rect x="872" y="306" width="282" height="149" rx="12" fill="#182b38" stroke="#5db9af" stroke-width="1.5"/>
+    <text x="891" y="342" class="heading">Assemble review cut</text>
+    <text x="891" y="378" class="body">FFmpeg edit and subtitles</text>
+    <text x="891" y="404" class="body">Local dub and lip-sync paths</text>
+    <text x="891" y="430" class="body">Separate derivative outputs</text>
+  </g>
+
+  <text x="46" y="504" class="section">ARTIFACTS AND REVIEW</text>
+  <g>
+    <rect x="44" y="524" width="548" height="132" rx="12" fill="#252742" stroke="#a6a4e8" stroke-width="1.5"/>
+    <text x="63" y="562" class="heading">Evidence on disk</text>
+    <text x="63" y="597" class="body">Episode and shot plans, media, receipts, cost ledger</text>
+    <text x="63" y="624" class="body">Review artifacts and auditable repair history</text>
+  </g>
+  <g>
+    <rect x="650" y="524" width="504" height="132" rx="12" fill="#252742" stroke="#a6a4e8" stroke-width="1.5"/>
+    <text x="669" y="562" class="heading">Assess, retake and review</text>
+    <text x="669" y="597" class="body">Identity, continuity, motion, timing and QC Desk</text>
+    <text x="669" y="624" class="body">Repair queue and G3 release gate</text>
+  </g>
+
+  <path class="line" d="M46 689H80"/>
+  <text x="93" y="694" class="foot">Artifact or task handoff</text>
+  <path class="human" d="M324 689H358"/>
+  <text x="371" y="694" class="foot">Human decision</text>
+</svg>
